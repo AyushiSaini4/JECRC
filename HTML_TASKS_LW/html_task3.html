@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Input Display</title>
+</head>
+<body>
+  <h2>Live Input Display</h2>
+
+  <input type="text" id="userInput" placeholder="Type something..." />
+  <button id="showBtn">Show</button>
+
+  <div id="output" style="margin-top: 15px; font-weight: bold;"></div>
+
+  <script>
+    // Add event listener to button
+    document.getElementById("showBtn").addEventListener("click", function () {
+      // Get input value
+      const inputValue = document.getElementById("userInput").value;
+
+      // Display value inside <div>
+      document.getElementById("output").innerText = "You typed: " + inputValue;
+    });
+  </script>
+</body>
+</html>

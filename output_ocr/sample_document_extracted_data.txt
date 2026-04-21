@@ -1,0 +1,23 @@
+--- Extracted Links from sample_document.png ---
+Link: 
+  Coordinates: (97, 101, 235, 112)
+  Confidence: 0.00
+--------------------
+Link: 
+  Coordinates: (159, 152, 264, 162)
+  Confidence: 78.55
+--------------------
+Link: 
+  Coordinates: (139, 202, 190, 212)
+  Confidence: 73.81
+--------------------
+Link: 
+  Coordinates: (120, 242, 189, 270)
+  Confidence: 48.00
+--------------------
+
+--- Extracted Email IDs from sample_document.png ---
+Email: support@example.com
+  Coordinates: (159, 152, 264, 162)
+  Confidence: 78.55
+--------------------

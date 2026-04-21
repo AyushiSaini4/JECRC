@@ -1,0 +1,21 @@
+{
+    "habits": [
+        "Read 10 pages daily",
+        "wake up early",
+        "early to bed",
+        "Eat Healthy"
+    ],
+    "progress": {
+        "Read 10 pages daily": [
+            "2025-10-09"
+        ],
+        "wake up early": [],
+        "early to bed": [
+            "2025-10-09"
+        ],
+        "Eat Healthy": [
+            "2025-10-09"
+        ]
+    },
+    "xp": 40
+}

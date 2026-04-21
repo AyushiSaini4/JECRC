@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JS Interactive Web App</title>
+</head>
+<body>
+  <script>
+    const name = prompt("What is your name?");
+    alert("Hello, " + name + "!");
+  </script>
+
+  <p id="message">This will change...</p>
+
+  <script>
+    document.getElementById("message").innerText = "JavaScript is Awesome!";
+  </script>
+
+  <h3>Enter something:</h3>
+  <input type="text" id="inputBox">
+  <button id="submitBtn">Submit</button>
+  <div id="outputBox"></div>
+
+  <script>
+    document.getElementById("submitBtn").addEventListener("click", function () {
+      const val = document.getElementById("inputBox").value;
+      document.getElementById("outputBox").innerText = "You entered: " + val;
+    });
+  </script>
+</body>
+</html>
